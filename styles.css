@@ -214,3 +214,8 @@ html { scroll-behavior: auto; }
 
 /* Contact headshots */
 .contact-avatar--photo { width: 72px; height: 72px; padding: 0; object-fit: cover; object-position: center 20%; background-color: var(--navy-tint); border: 3px solid var(--navy-tint-strong); }
+
+/* Agency names under each header logo */
+.header-agency-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.header-agency-row .header-agency-line { max-width: 48%; }
+.header-agency-line--right { text-align: right; }
