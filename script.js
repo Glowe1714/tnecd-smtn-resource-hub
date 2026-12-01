@@ -77,6 +77,7 @@ email: "john.hatfield@tn.gov",
 phone: "615-290-2227",
 phoneHref: "+16152902227",
 vcardFilename: "John-Hatfield-TNECD.vcf",
+photo: "assets/John%20Hatfield%20Photo.png",
 },
 {
 id: "greg-lowe",
@@ -90,6 +91,7 @@ email: "greg.lowe@tn.gov",
 phone: "615-795-8729",
 phoneHref: "+16157958729",
 vcardFilename: "Greg-Lowe-TNECD.vcf",
+photo: "assets/Greg%20Lowe%20Photo.png",
 },
 ],
 };
@@ -234,10 +236,21 @@ card.className = "contact-card";
 card.id = `contact-card-${contact.id}`;
 const header = document.createElement("div");
 header.className = "contact-header";
-const avatar = document.createElement("div");
+let avatar;
+if (contact.photo) {
+avatar = document.createElement("img");
+avatar.className = "contact-avatar contact-avatar--photo";
+avatar.src = contact.photo;
+avatar.alt = "Photo of " + contact.name;
+avatar.width = 72;
+avatar.height = 72;
+avatar.loading = "lazy";
+} else {
+avatar = document.createElement("div");
 avatar.className = "contact-avatar";
 avatar.setAttribute("aria-hidden", "true");
 avatar.textContent = contact.initials;
+}
 const identity = document.createElement("div");
 const nameEl = document.createElement("h3");
 nameEl.className = "contact-name";

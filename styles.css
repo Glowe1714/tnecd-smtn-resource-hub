@@ -211,3 +211,6 @@ a { color: var(--navy); }
 html { scroll-behavior: auto; }
 *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+/* Contact headshots */
+.contact-avatar--photo { width: 72px; height: 72px; padding: 0; object-fit: cover; object-position: center 20%; background-color: var(--navy-tint); border: 3px solid var(--navy-tint-strong); }
