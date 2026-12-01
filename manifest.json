@@ -1,0 +1,19 @@
+{
+  "name": "TNECD Southern Middle Tennessee Resource Hub",
+  "short_name": "TNECD SMT Hub",
+  "description": "Official TNECD and TNWorks resources, incentives, eligibility information, and regional contacts for Southern Middle Tennessee.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#002D72",
+  "icons": [
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
