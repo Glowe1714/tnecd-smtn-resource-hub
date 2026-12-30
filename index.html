@@ -17,6 +17,7 @@ content="Official TNECD and TNWorks resource hub for companies, communities, and
 <meta name="apple-mobile-web-app-title" content="TNECD SMT Hub">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="icon" type="image/png" sizes="180x180" href="assets/apple-touch-icon.png">
 
 <!-- Clean civic typography (Public Sans, USWDS standard) with instant system fallback -->
@@ -324,5 +325,12 @@ Links go to official TNECD and State of Tennessee websites.
 <div id="status-toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
 <script src="script.js?v=3"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
+</script>
 </body>
 </html>
